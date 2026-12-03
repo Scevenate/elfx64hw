@@ -1,0 +1,145 @@
+{
+  "version": 1,
+  "tags": [
+    {
+      "id": "tag-mx7fmki4-c-53y0gb",
+      "from": 0,
+      "to": 4,
+      "color": "#56B4E9",
+      "caption": "_ELF"
+    },
+    {
+      "id": "tag-mx7fuuvc-p-qioh87",
+      "from": 4,
+      "to": 5,
+      "color": "#CC79A7",
+      "caption": "64 bit"
+    },
+    {
+      "id": "tag-mx7fs7ls-j-7im4gu",
+      "from": 5,
+      "to": 6,
+      "color": "#D55E00",
+      "caption": "Little endian for human readability"
+    },
+    {
+      "id": "tag-mx7fma6p-b-rh1ff2",
+      "from": 6,
+      "to": 7,
+      "color": "#0072B2",
+      "caption": "ELF version 1"
+    },
+    {
+      "id": "tag-mx7gh8as-1e-no4wyv",
+      "from": 7,
+      "to": 8,
+      "color": "#E69F00",
+      "caption": "System V ABI"
+    },
+    {
+      "id": "tag-mx7gheej-1f-c2jfia",
+      "from": 8,
+      "to": 9,
+      "color": "#CC79A7",
+      "caption": "System V ABI Version 0"
+    },
+    {
+      "id": "tag-mx7gidlx-1h-7adys4",
+      "from": 9,
+      "to": 16,
+      "color": "transparent",
+      "caption": "padding"
+    },
+    {
+      "id": "tag-mx7fug6x-o-9dl09t",
+      "from": 16,
+      "to": 18,
+      "color": "#F0E442",
+      "caption": "PIE"
+    },
+    {
+      "id": "tag-mx7fucvy-n-7q41cx",
+      "from": 18,
+      "to": 20,
+      "color": "#0072B2",
+      "caption": "x64"
+    },
+    {
+      "id": "tag-mx7fyc9e-r-uojr1k",
+      "from": 20,
+      "to": 24,
+      "color": "#E69F00",
+      "caption": "ELF version 1"
+    },
+    {
+      "id": "tag-mx7gc415-16-rkf582",
+      "from": 24,
+      "to": 32,
+      "color": "#D55E00",
+      "caption": "Entry point (Using real offset to take care of paging problem)"
+    },
+    {
+      "id": "tag-mx7g9dih-13-cku766",
+      "from": 32,
+      "to": 40,
+      "color": "#009E73",
+      "caption": "Program header offset"
+    },
+    {
+      "id": "tag-mx7gb16l-15-zjh28r",
+      "from": 40,
+      "to": 48,
+      "color": "#56B4E9",
+      "caption": "Section header offset"
+    },
+    {
+      "id": "tag-mx7giaay-1g-u73f3r",
+      "from": 48,
+      "to": 52,
+      "color": "transparent",
+      "caption": "flags"
+    },
+    {
+      "id": "tag-mx7gixwa-1j-mp462l",
+      "from": 52,
+      "to": 54,
+      "color": "#56B4E9",
+      "caption": "ELF header size"
+    },
+    {
+      "id": "tag-mx7gjwo7-1p-adok6q",
+      "from": 54,
+      "to": 56,
+      "color": "#D55E00",
+      "caption": "Program header entry size"
+    },
+    {
+      "id": "tag-mx7gkm6c-1s-cafn1p",
+      "from": 56,
+      "to": 58,
+      "color": "#E69F00",
+      "caption": "Program header entry count"
+    },
+    {
+      "id": "tag-mx7gl76s-1u-gy39xt",
+      "from": 58,
+      "to": 60,
+      "color": "#D55E00",
+      "caption": "Section header entry size"
+    },
+    {
+      "id": "tag-mx7glivv-1x-suh82n",
+      "from": 60,
+      "to": 62,
+      "color": "#CC79A7",
+      "caption": "Section header entry count"
+    },
+    {
+      "id": "tag-mx7gnn1j-21-gesota",
+      "from": 62,
+      "to": 64,
+      "color": "#F0E442",
+      "caption": ".shstrtab index"
+    }
+  ]
+}
