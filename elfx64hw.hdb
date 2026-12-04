@@ -16,11 +16,11 @@
       "caption": "64 bit"
     },
     {
-      "id": "tag-mx7fs7ls-j-7im4gu",
+      "id": "tag-mx8supes-l-beuz8h",
       "from": 5,
       "to": 6,
       "color": "#D55E00",
-      "caption": "Little endian for human readability"
+      "caption": "Little endian because I have no choice"
     },
     {
       "id": "tag-mx7fma6p-b-rh1ff2",
@@ -44,10 +44,10 @@
       "caption": "System V ABI Version 0"
     },
     {
-      "id": "tag-mx7gidlx-1h-7adys4",
+      "id": "tag-mx8siooj-8-gelpxl",
       "from": 9,
       "to": 16,
-      "color": "transparent",
+      "color": "#56B4E9",
       "caption": "padding"
     },
     {
@@ -72,11 +72,11 @@
       "caption": "ELF version 1"
     },
     {
-      "id": "tag-mx7gc415-16-rkf582",
+      "id": "tag-mx8rfw1i-1g-ugw0qg",
       "from": 24,
       "to": 32,
       "color": "#D55E00",
-      "caption": "Entry point (Using real offset to take care of paging problem)"
+      "caption": "Entry point"
     },
     {
       "id": "tag-mx7g9dih-13-cku766",
@@ -86,17 +86,17 @@
       "caption": "Program header offset"
     },
     {
-      "id": "tag-mx7gb16l-15-zjh28r",
+      "id": "tag-mx8sigqk-6-rqrweh",
       "from": 40,
       "to": 48,
-      "color": "#56B4E9",
+      "color": "#0072B2",
       "caption": "Section header offset"
     },
     {
-      "id": "tag-mx7giaay-1g-u73f3r",
+      "id": "tag-mx8sijnn-7-8a5m8h",
       "from": 48,
       "to": 52,
-      "color": "transparent",
+      "color": "#D55E00",
       "caption": "flags"
     },
     {
@@ -114,32 +114,95 @@
       "caption": "Program header entry size"
     },
     {
-      "id": "tag-mx7gkm6c-1s-cafn1p",
+      "id": "tag-mx8rgezs-1i-y0a4nt",
       "from": 56,
       "to": 58,
-      "color": "#E69F00",
+      "color": "#F0E442",
       "caption": "Program header entry count"
     },
     {
-      "id": "tag-mx7gl76s-1u-gy39xt",
+      "id": "tag-mx8swusy-r-3i0ahl",
       "from": 58,
       "to": 60,
-      "color": "#D55E00",
+      "color": "#CC79A7",
       "caption": "Section header entry size"
     },
     {
-      "id": "tag-mx7glivv-1x-suh82n",
+      "id": "tag-mx8sx7oi-t-8nucs4",
       "from": 60,
       "to": 62,
-      "color": "#CC79A7",
+      "color": "#009E73",
       "caption": "Section header entry count"
     },
     {
-      "id": "tag-mx7gnn1j-21-gesota",
+      "id": "tag-mx8sxfwa-v-h9636w",
       "from": 62,
       "to": 64,
-      "color": "#F0E442",
+      "color": "#56B4E9",
       "caption": ".shstrtab index"
+    },
+    {
+      "id": "tag-mx8skgix-f-y6jzgv",
+      "from": 64,
+      "to": 71,
+      "color": "#CC79A7",
+      "caption": "rex.w lea modr/m(rax, disp32)"
+    },
+    {
+      "id": "tag-mx8ska6a-e-wk8aqs",
+      "from": 71,
+      "to": 76,
+      "color": "#0072B2",
+      "caption": "push imm32"
+    },
+    {
+      "id": "tag-mx8sk5qp-d-seh99j",
+      "from": 76,
+      "to": 82,
+      "color": "#D55E00",
+      "caption": "push modr/m(disp32)"
+    },
+    {
+      "id": "tag-mx8syfpm-w-a7mrgu",
+      "from": 82,
+      "to": 88,
+      "color": "#E69F00",
+      "caption": "jmp *modr/m(disp32)"
+    },
+    {
+      "id": "tag-mx8sjucd-b-bs0pri",
+      "from": 88,
+      "to": 95,
+      "color": "#56B4E9",
+      "caption": "rex.w mov modr/m(rax, imm32)"
+    },
+    {
+      "id": "tag-mx8sjkx8-a-cmr6mt",
+      "from": 95,
+      "to": 97,
+      "color": "#CC79A7",
+      "caption": "syscall"
+    },
+    {
+      "id": "tag-mx8rda2m-1a-btv8fk",
+      "from": 97,
+      "to": 111,
+      "color": "#F0E442",
+      "caption": "Hello, world!"
+    },
+    {
+      "id": "tag-mx8s5hsk-22-qjfa7j",
+      "from": 111,
+      "to": 139,
+      "color": "#0072B2",
+      "caption": ".interp"
+    },
+    {
+      "id": "tag-mx8sj1al-9-urga74",
+      "from": 139,
+      "to": 144,
+      "color": "#009E73",
+      "caption": ".dynstr"
     }
   ]
 }
