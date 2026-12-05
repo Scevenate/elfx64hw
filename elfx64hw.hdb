@@ -114,6 +114,13 @@
       "caption": "Program header entry size"
     },
     {
+      "id": "tag-mxaf0p8v-46-zmn8w9",
+      "from": 56,
+      "to": 58,
+      "color": "#F0E442",
+      "caption": "Section header entry count"
+    },
+    {
       "id": "tag-mx8swusy-r-3i0ahl",
       "from": 58,
       "to": 60,
@@ -226,15 +233,8 @@
       "caption": ".interp null end & .dynstr null start"
     },
     {
-      "id": "tag-mxac84hu-26-xln36k",
+      "id": "tag-mxaf1vip-48-iq0oti",
       "from": 146,
-      "to": 158,
-      "color": "#009E73",
-      "caption": ".dynstr"
-    },
-    {
-      "id": "tag-mxac84hu-27-ovs585",
-      "from": 159,
       "to": 161,
       "color": "#009E73",
       "caption": ".dynstr"
