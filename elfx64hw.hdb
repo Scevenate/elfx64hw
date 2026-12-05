@@ -114,10 +114,10 @@
       "caption": "Program header entry size"
     },
     {
-      "id": "tag-mx8rgezs-1i-y0a4nt",
+      "id": "tag-mx922m34-o-dbgr1v",
       "from": 56,
       "to": 58,
-      "color": "#F0E442",
+      "color": "#56B4E9",
       "caption": "Program header entry count"
     },
     {
@@ -142,67 +142,179 @@
       "caption": ".shstrtab index"
     },
     {
-      "id": "tag-mx8skgix-f-y6jzgv",
+      "id": "tag-mx9tjr56-g-g1ny0x",
       "from": 64,
-      "to": 71,
-      "color": "#CC79A7",
-      "caption": "rex.w lea modr/m(rax, disp32)"
+      "to": 83,
+      "color": "#F0E442",
+      "caption": ".dynsym first null symbol (borrowing a few 0x00 bytes from ELF header)"
     },
     {
-      "id": "tag-mx8ska6a-e-wk8aqs",
-      "from": 71,
-      "to": 76,
-      "color": "#0072B2",
-      "caption": "push imm32"
-    },
-    {
-      "id": "tag-mx8sk5qp-d-seh99j",
-      "from": 76,
-      "to": 82,
-      "color": "#D55E00",
-      "caption": "push modr/m(disp32)"
-    },
-    {
-      "id": "tag-mx8syfpm-w-a7mrgu",
-      "from": 82,
-      "to": 88,
+      "id": "tag-mx9tbik1-5-ntuuwv",
+      "from": 83,
+      "to": 87,
       "color": "#E69F00",
-      "caption": "jmp *modr/m(disp32)"
+      "caption": "puts .dynstr index"
     },
     {
-      "id": "tag-mx8sjucd-b-bs0pri",
+      "id": "tag-mx9tcnep-7-x80aeg",
+      "from": 87,
+      "to": 88,
+      "color": "#0072B2",
+      "caption": "puts global code symbol"
+    },
+    {
+      "id": "tag-mx9tdrj9-9-4ondtr",
       "from": 88,
-      "to": 95,
+      "to": 89,
+      "color": "#009E73",
+      "caption": "puts visible symbol"
+    },
+    {
+      "id": "tag-mx9tfj5r-d-khzpvf",
+      "from": 89,
+      "to": 91,
+      "color": "#E69F00",
+      "caption": "puts section index"
+    },
+    {
+      "id": "tag-mx9tk7rc-i-v04gxf",
+      "from": 91,
+      "to": 99,
+      "color": "#0072B2",
+      "caption": "puts address"
+    },
+    {
+      "id": "tag-mx9tllna-m-9hjwpb",
+      "from": 99,
+      "to": 107,
+      "color": "#009E73",
+      "caption": "puts slot size"
+    },
+    {
+      "id": "tag-mx91iz97-6-y3ve7c",
+      "from": 107,
+      "to": 114,
+      "color": "#CC79A7",
+      "caption": "rex.w lea modr/m(rax, disp32) (string)"
+    },
+    {
+      "id": "tag-mx91dgp4-0-8c8r3v",
+      "from": 114,
+      "to": 119,
+      "color": "#0072B2",
+      "caption": "push imm32 (puts)"
+    },
+    {
+      "id": "tag-mx91dnt8-1-x0u9s1",
+      "from": 119,
+      "to": 125,
+      "color": "#D55E00",
+      "caption": "push modr/m(disp32) (link_map)"
+    },
+    {
+      "id": "tag-mx91ifzl-4-w5frut",
+      "from": 125,
+      "to": 131,
+      "color": "#E69F00",
+      "caption": "jmp *modr/m(disp32) (dynamic linker call)"
+    },
+    {
+      "id": "tag-mx91xx1h-f-n2o533",
+      "from": 131,
+      "to": 134,
       "color": "#56B4E9",
-      "caption": "rex.w mov modr/m(rax, imm32)"
+      "caption": "rex.w mov modr/m(rax, imm32) (exit)"
+    },
+    {
+      "id": "tag-mx91xx1h-h-zqhy5t",
+      "from": 134,
+      "to": 135,
+      "color": "#56B4E9",
+      "caption": "jmp *modr/m(disp32) (dynamic linker call)"
+    },
+    {
+      "id": "tag-mx91xx1h-g-ec76uy",
+      "from": 135,
+      "to": 138,
+      "color": "#56B4E9",
+      "caption": "rex.w mov modr/m(rax, imm32) (exit)"
     },
     {
       "id": "tag-mx8sjkx8-a-cmr6mt",
-      "from": 95,
-      "to": 97,
+      "from": 138,
+      "to": 140,
       "color": "#CC79A7",
       "caption": "syscall"
     },
     {
       "id": "tag-mx8rda2m-1a-btv8fk",
-      "from": 97,
-      "to": 111,
+      "from": 140,
+      "to": 154,
       "color": "#F0E442",
       "caption": "Hello, world!"
     },
     {
-      "id": "tag-mx8s5hsk-22-qjfa7j",
-      "from": 111,
-      "to": 139,
+      "id": "tag-mx924f8v-t-kz2k1j",
+      "from": 154,
+      "to": 157,
       "color": "#0072B2",
       "caption": ".interp"
     },
     {
+      "id": "tag-mx924f8v-v-5l319y",
+      "from": 157,
+      "to": 158,
+      "color": "#0072B2",
+      "caption": "Section header offset"
+    },
+    {
+      "id": "tag-mx924f8v-u-1cfv2t",
+      "from": 158,
+      "to": 181,
+      "color": "#0072B2",
+      "caption": ".interp"
+    },
+    {
+      "id": "tag-mx920bqv-l-cq5630",
+      "from": 181,
+      "to": 182,
+      "color": "#F0E442",
+      "caption": ".interp null end & .dynstr null start"
+    },
+    {
       "id": "tag-mx8sj1al-9-urga74",
-      "from": 139,
-      "to": 144,
+      "from": 182,
+      "to": 197,
       "color": "#009E73",
       "caption": ".dynstr"
+    },
+    {
+      "id": "tag-mx9ub8hh-y-063ffr",
+      "from": 197,
+      "to": 205,
+      "color": "#D55E00",
+      "caption": ".rela puts undef addr"
+    },
+    {
+      "id": "tag-mx9u6vml-w-4njeed",
+      "from": 205,
+      "to": 209,
+      "color": "#56B4E9",
+      "caption": ".rela puts JUMP_SLO"
+    },
+    {
+      "id": "tag-mx9u71mg-x-qqeew9",
+      "from": 209,
+      "to": 213,
+      "color": "#E69F00",
+      "caption": ".rela puts symbol index"
+    },
+    {
+      "id": "tag-mx9u5jyb-u-pson0q",
+      "from": 213,
+      "to": 221,
+      "color": "#0072B2",
+      "caption": ".rela addend (AI says glibc expects a 24 byte addended entry)"
     }
   ]
 }
