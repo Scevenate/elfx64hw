@@ -114,13 +114,6 @@
       "caption": "Program header entry size"
     },
     {
-      "id": "tag-mx922m34-o-dbgr1v",
-      "from": 56,
-      "to": 58,
-      "color": "#56B4E9",
-      "caption": "Program header entry count"
-    },
-    {
       "id": "tag-mx8swusy-r-3i0ahl",
       "from": 58,
       "to": 60,
@@ -142,179 +135,564 @@
       "caption": ".shstrtab index"
     },
     {
-      "id": "tag-mx9tjr56-g-g1ny0x",
-      "from": 64,
-      "to": 83,
-      "color": "#F0E442",
-      "caption": ".dynsym first null symbol (borrowing a few 0x00 bytes from ELF header)"
-    },
-    {
-      "id": "tag-mx9tbik1-5-ntuuwv",
-      "from": 83,
-      "to": 87,
-      "color": "#E69F00",
-      "caption": "puts .dynstr index"
-    },
-    {
-      "id": "tag-mx9tcnep-7-x80aeg",
-      "from": 87,
-      "to": 88,
-      "color": "#0072B2",
-      "caption": "puts global code symbol"
-    },
-    {
-      "id": "tag-mx9tdrj9-9-4ondtr",
-      "from": 88,
-      "to": 89,
-      "color": "#009E73",
-      "caption": "puts visible symbol"
-    },
-    {
-      "id": "tag-mx9tfj5r-d-khzpvf",
-      "from": 89,
-      "to": 91,
-      "color": "#E69F00",
-      "caption": "puts section index"
-    },
-    {
-      "id": "tag-mx9tk7rc-i-v04gxf",
-      "from": 91,
-      "to": 99,
-      "color": "#0072B2",
-      "caption": "puts address"
-    },
-    {
-      "id": "tag-mx9tllna-m-9hjwpb",
-      "from": 99,
-      "to": 107,
-      "color": "#009E73",
-      "caption": "puts slot size"
-    },
-    {
       "id": "tag-mx91iz97-6-y3ve7c",
-      "from": 107,
-      "to": 114,
+      "from": 64,
+      "to": 71,
       "color": "#CC79A7",
       "caption": "rex.w lea modr/m(rax, disp32) (string)"
     },
     {
-      "id": "tag-mx91dgp4-0-8c8r3v",
-      "from": 114,
-      "to": 119,
-      "color": "#0072B2",
-      "caption": "push imm32 (puts)"
+      "id": "tag-mxacior6-2v-goti1o",
+      "from": 71,
+      "to": 76,
+      "color": "#009E73",
+      "caption": "call rel32 (stub)"
     },
     {
-      "id": "tag-mx91dnt8-1-x0u9s1",
-      "from": 119,
-      "to": 125,
-      "color": "#D55E00",
-      "caption": "push modr/m(disp32) (link_map)"
+      "id": "tag-mxadw0w1-3z-azgccu",
+      "from": 76,
+      "to": 78,
+      "color": "#F0E442",
+      "caption": "xor edi, edi"
     },
     {
-      "id": "tag-mx91ifzl-4-w5frut",
-      "from": 125,
-      "to": 131,
-      "color": "#E69F00",
-      "caption": "jmp *modr/m(disp32) (dynamic linker call)"
-    },
-    {
-      "id": "tag-mx91xx1h-f-n2o533",
-      "from": 131,
-      "to": 134,
-      "color": "#56B4E9",
-      "caption": "rex.w mov modr/m(rax, imm32) (exit)"
-    },
-    {
-      "id": "tag-mx91xx1h-h-zqhy5t",
-      "from": 134,
-      "to": 135,
-      "color": "#56B4E9",
-      "caption": "jmp *modr/m(disp32) (dynamic linker call)"
-    },
-    {
-      "id": "tag-mx91xx1h-g-ec76uy",
-      "from": 135,
-      "to": 138,
+      "id": "tag-mxa4bi4n-2r-nuhhja",
+      "from": 78,
+      "to": 85,
       "color": "#56B4E9",
       "caption": "rex.w mov modr/m(rax, imm32) (exit)"
     },
     {
       "id": "tag-mx8sjkx8-a-cmr6mt",
-      "from": 138,
-      "to": 140,
+      "from": 85,
+      "to": 87,
       "color": "#CC79A7",
       "caption": "syscall"
     },
     {
-      "id": "tag-mx8rda2m-1a-btv8fk",
-      "from": 140,
-      "to": 154,
+      "id": "tag-mxaddn6i-3s-nsh42x",
+      "from": 87,
+      "to": 92,
+      "color": "#0072B2",
+      "caption": "push imm32 (puts)"
+    },
+    {
+      "id": "tag-mxade5zt-3w-wzi1ew",
+      "from": 92,
+      "to": 98,
+      "color": "#CC79A7",
+      "caption": "push modr/m(disp32) (link_map)"
+    },
+    {
+      "id": "tag-mxacjhy4-2z-n2j0c4",
+      "from": 98,
+      "to": 104,
+      "color": "#D55E00",
+      "caption": "jump *modr/m(disp32) (_dl_runtime_resolve)"
+    },
+    {
+      "id": "tag-mxaelrpr-44-97822k",
+      "from": 104,
+      "to": 118,
       "color": "#F0E442",
-      "caption": "Hello, world!"
+      "caption": "Hello, world"
     },
     {
       "id": "tag-mx924f8v-t-kz2k1j",
-      "from": 154,
-      "to": 157,
+      "from": 118,
+      "to": 121,
       "color": "#0072B2",
       "caption": ".interp"
     },
     {
       "id": "tag-mx924f8v-v-5l319y",
-      "from": 157,
-      "to": 158,
+      "from": 121,
+      "to": 122,
       "color": "#0072B2",
       "caption": "Section header offset"
     },
     {
       "id": "tag-mx924f8v-u-1cfv2t",
-      "from": 158,
-      "to": 181,
+      "from": 122,
+      "to": 145,
       "color": "#0072B2",
       "caption": ".interp"
     },
     {
       "id": "tag-mx920bqv-l-cq5630",
-      "from": 181,
-      "to": 182,
+      "from": 145,
+      "to": 146,
       "color": "#F0E442",
       "caption": ".interp null end & .dynstr null start"
     },
     {
-      "id": "tag-mx8sj1al-9-urga74",
-      "from": 182,
-      "to": 197,
+      "id": "tag-mxac84hu-26-xln36k",
+      "from": 146,
+      "to": 158,
       "color": "#009E73",
       "caption": ".dynstr"
     },
     {
-      "id": "tag-mx9ub8hh-y-063ffr",
-      "from": 197,
-      "to": 205,
-      "color": "#D55E00",
-      "caption": ".rela puts undef addr"
+      "id": "tag-mxac84hu-27-ovs585",
+      "from": 159,
+      "to": 161,
+      "color": "#009E73",
+      "caption": ".dynstr"
     },
     {
-      "id": "tag-mx9u6vml-w-4njeed",
-      "from": 205,
+      "id": "tag-mxacmf2c-31-46avrc",
+      "from": 161,
+      "to": 169,
+      "color": "#D55E00",
+      "caption": "DT_STRTAB"
+    },
+    {
+      "id": "tag-mxa3fcxe-1n-x78h1y",
+      "from": 169,
+      "to": 177,
+      "color": "#CC79A7",
+      "caption": "STRTAB offset"
+    },
+    {
+      "id": "tag-mxa3fwac-1p-otibz5",
+      "from": 177,
+      "to": 185,
+      "color": "#0072B2",
+      "caption": "DT_STRSZ"
+    },
+    {
+      "id": "tag-mxa3glen-1s-5ghecw",
+      "from": 185,
+      "to": 193,
+      "color": "#E69F00",
+      "caption": ".dynstr size"
+    },
+    {
+      "id": "tag-mxa3utq6-1u-ju7hb6",
+      "from": 193,
+      "to": 201,
+      "color": "#009E73",
+      "caption": "DT_SYMTAB"
+    },
+    {
+      "id": "tag-mxa3vu69-1y-48fs8e",
+      "from": 201,
       "to": 209,
+      "color": "#F0E442",
+      "caption": ".dynsym offset"
+    },
+    {
+      "id": "tag-mxa3y30y-21-vwm2xr",
+      "from": 209,
+      "to": 217,
+      "color": "#D55E00",
+      "caption": "DT_SYMENT"
+    },
+    {
+      "id": "tag-mxa3yq8i-23-z45xdl",
+      "from": 217,
+      "to": 225,
+      "color": "#0072B2",
+      "caption": ".dynsym entry size"
+    },
+    {
+      "id": "tag-mxa42lo2-25-73bjxe",
+      "from": 225,
+      "to": 233,
+      "color": "#E69F00",
+      "caption": "DT_JMPREL"
+    },
+    {
+      "id": "tag-mxa44md6-27-nb7xzt",
+      "from": 233,
+      "to": 241,
       "color": "#56B4E9",
+      "caption": ".rela offset"
+    },
+    {
+      "id": "tag-mxa460a4-29-ihhqln",
+      "from": 241,
+      "to": 249,
+      "color": "#F0E442",
+      "caption": "DT_PLTRELSZ"
+    },
+    {
+      "id": "tag-mxa46adn-2b-pacfa0",
+      "from": 249,
+      "to": 257,
+      "color": "#E69F00",
+      "caption": ".rela entry size"
+    },
+    {
+      "id": "tag-mxa47frw-2d-5ip3eb",
+      "from": 257,
+      "to": 265,
+      "color": "#009E73",
+      "caption": "DT_PLTREL"
+    },
+    {
+      "id": "tag-mxa47p28-2g-rrelz0",
+      "from": 265,
+      "to": 273,
+      "color": "#CC79A7",
+      "caption": ".rela type"
+    },
+    {
+      "id": "tag-mxa48gg6-2i-7y52ai",
+      "from": 273,
+      "to": 281,
+      "color": "#D55E00",
+      "caption": "DT_PLTGOT"
+    },
+    {
+      "id": "tag-mxa5jt2k-4d-gyfkw1",
+      "from": 281,
+      "to": 289,
+      "color": "#E69F00",
+      "caption": ".plt.got addr"
+    },
+    {
+      "id": "tag-mxa49n83-2m-93grd5",
+      "from": 289,
+      "to": 297,
+      "color": "#009E73",
+      "caption": "DT_NEEDED"
+    },
+    {
+      "id": "tag-mxa4ccsk-2t-iaofhb",
+      "from": 297,
+      "to": 305,
+      "color": "#0072B2",
+      "caption": "libc .dynstr index"
+    },
+    {
+      "id": "tag-mxa4ctz0-2v-ag815r",
+      "from": 305,
+      "to": 321,
+      "color": "#F0E442",
+      "caption": "DT_NULL entry"
+    },
+    {
+      "id": "tag-mxa4e7hk-2y-3sr4cx",
+      "from": 321,
+      "to": 322,
+      "color": "#D55E00",
+      "caption": "Last byte of .dynsym first null entry (rest is borrowed from .dynamic)"
+    },
+    {
+      "id": "tag-mxa4epmw-30-2slild",
+      "from": 322,
+      "to": 326,
+      "color": "#009E73",
+      "caption": "puts .dynstr index"
+    },
+    {
+      "id": "tag-mxa4f402-32-g3ewkx",
+      "from": 326,
+      "to": 327,
+      "color": "#0072B2",
+      "caption": "puts global code symbol"
+    },
+    {
+      "id": "tag-mxa4fczq-34-kl48a6",
+      "from": 327,
+      "to": 328,
+      "color": "#CC79A7",
+      "caption": "puts visible symbol"
+    },
+    {
+      "id": "tag-mxa4fsqq-36-8ziic4",
+      "from": 328,
+      "to": 330,
+      "color": "#D55E00",
+      "caption": "puts section index"
+    },
+    {
+      "id": "tag-mxa4gie3-38-kub4wd",
+      "from": 330,
+      "to": 338,
+      "color": "#56B4E9",
+      "caption": "puts slot addr"
+    },
+    {
+      "id": "tag-mxa4h1h0-3a-2o4zqc",
+      "from": 338,
+      "to": 346,
+      "color": "#F0E442",
+      "caption": "puts slot size"
+    },
+    {
+      "id": "tag-mxa4lnaq-3e-n7eytv",
+      "from": 346,
+      "to": 347,
+      "color": "#009E73",
+      "caption": ".rela puts addr last byte (borrowing zeros from .dynsym)"
+    },
+    {
+      "id": "tag-mxa4m7er-3h-b9qmjq",
+      "from": 347,
+      "to": 351,
+      "color": "#E69F00",
       "caption": ".rela puts JUMP_SLO"
     },
     {
-      "id": "tag-mx9u71mg-x-qqeew9",
-      "from": 209,
-      "to": 213,
-      "color": "#E69F00",
+      "id": "tag-mxa4mkso-3k-ghs5i1",
+      "from": 351,
+      "to": 355,
+      "color": "#D55E00",
       "caption": ".rela puts symbol index"
     },
     {
-      "id": "tag-mx9u5jyb-u-pson0q",
-      "from": 213,
-      "to": 221,
+      "id": "tag-mxa4n692-3n-bfugec",
+      "from": 355,
+      "to": 363,
+      "color": "#CC79A7",
+      "caption": ".rela addend"
+    },
+    {
+      "id": "tag-mxacy8tm-3n-xokzt3",
+      "from": 363,
+      "to": 367,
+      "color": "#009E73",
+      "caption": "PT_PHDR"
+    },
+    {
+      "id": "tag-mxacnymy-35-fijb7b",
+      "from": 367,
+      "to": 371,
+      "color": "#E69F00",
+      "caption": "R"
+    },
+    {
+      "id": "tag-mxacors3-37-4l6sbi",
+      "from": 371,
+      "to": 379,
+      "color": "#009E73",
+      "caption": "phdr offset"
+    },
+    {
+      "id": "tag-mxacp5gx-39-qwt1h1",
+      "from": 379,
+      "to": 387,
+      "color": "#F0E442",
+      "caption": "phdr addr"
+    },
+    {
+      "id": "tag-mxacph8t-3b-q0380j",
+      "from": 387,
+      "to": 395,
       "color": "#0072B2",
-      "caption": ".rela addend (AI says glibc expects a 24 byte addended entry)"
+      "caption": "phdr phsical addr"
+    },
+    {
+      "id": "tag-mxacq3dp-3d-ftfl8z",
+      "from": 395,
+      "to": 403,
+      "color": "#CC79A7",
+      "caption": "phdr file size"
+    },
+    {
+      "id": "tag-mxacqgu2-3f-mmriqp",
+      "from": 403,
+      "to": 411,
+      "color": "#009E73",
+      "caption": "phdr mem size"
+    },
+    {
+      "id": "tag-mxacqq0b-3i-7olzm0",
+      "from": 411,
+      "to": 419,
+      "color": "#E69F00",
+      "caption": "no alignment"
+    },
+    {
+      "id": "tag-mxa55rhd-3p-18ysmj",
+      "from": 419,
+      "to": 423,
+      "color": "#F0E442",
+      "caption": "PT_DYNAMIC"
+    },
+    {
+      "id": "tag-mxa56pm0-3r-x3u589",
+      "from": 423,
+      "to": 427,
+      "color": "#D55E00",
+      "caption": "R"
+    },
+    {
+      "id": "tag-mxa5f1rx-48-mx6qo7",
+      "from": 427,
+      "to": 435,
+      "color": "#56B4E9",
+      "caption": ".dynamic offset also GOT[0]"
+    },
+    {
+      "id": "tag-mxa5fdf6-49-8p3lt7",
+      "from": 435,
+      "to": 443,
+      "color": "#009E73",
+      "caption": ".dynamic addr, runtime GOT[1] link_map"
+    },
+    {
+      "id": "tag-mxadg5pg-3x-2su86o",
+      "from": 443,
+      "to": 451,
+      "color": "#CC79A7",
+      "caption": ".dynamic physical addr, runtime GOT[2] _dl_runtime_resolve"
+    },
+    {
+      "id": "tag-mxa5fzd5-4b-qn32ka",
+      "from": 451,
+      "to": 459,
+      "color": "#D55E00",
+      "caption": ".dynamic file size, runtime GOT[3] puts slot"
+    },
+    {
+      "id": "tag-mxa5bjyr-45-q81bcx",
+      "from": 459,
+      "to": 467,
+      "color": "#F0E442",
+      "caption": ".dynamic mem size"
+    },
+    {
+      "id": "tag-mxa5dlg8-47-b4g2w6",
+      "from": 467,
+      "to": 475,
+      "color": "#E69F00",
+      "caption": "no alignment"
+    },
+    {
+      "id": "tag-mxa5obtk-4g-16dedd",
+      "from": 475,
+      "to": 479,
+      "color": "#0072B2",
+      "caption": "PT_INTERP"
+    },
+    {
+      "id": "tag-mxa5okdb-4i-rni3cl",
+      "from": 479,
+      "to": 483,
+      "color": "#009E73",
+      "caption": "R"
+    },
+    {
+      "id": "tag-mxa5p5b9-4k-hbmfvs",
+      "from": 483,
+      "to": 491,
+      "color": "#F0E442",
+      "caption": ".interp offset"
+    },
+    {
+      "id": "tag-mxa5qa6f-4m-pbhrvm",
+      "from": 491,
+      "to": 499,
+      "color": "#D55E00",
+      "caption": ".interp addr"
+    },
+    {
+      "id": "tag-mxa5qrnh-4o-oww7d1",
+      "from": 499,
+      "to": 507,
+      "color": "#009E73",
+      "caption": ".interp physical addr"
+    },
+    {
+      "id": "tag-mxacan98-2f-bnsycw",
+      "from": 507,
+      "to": 508,
+      "color": "#CC79A7",
+      "caption": "phdr file offset"
+    },
+    {
+      "id": "tag-mxacan98-2e-di93co",
+      "from": 508,
+      "to": 515,
+      "color": "#CC79A7",
+      "caption": ".interp file size"
+    },
+    {
+      "id": "tag-mxa5zwo4-57-rx9pvm",
+      "from": 515,
+      "to": 520,
+      "color": "#56B4E9",
+      "caption": ".interp mem size"
+    },
+    {
+      "id": "tag-mxa5zwo4-59-r8prvj",
+      "from": 520,
+      "to": 521,
+      "color": "#56B4E9",
+      "caption": "mmap "
+    },
+    {
+      "id": "tag-mxa5zwo4-58-o0ayh0",
+      "from": 521,
+      "to": 523,
+      "color": "#56B4E9",
+      "caption": ".interp mem size"
+    },
+    {
+      "id": "tag-mxa5simd-4u-xoe6tl",
+      "from": 523,
+      "to": 531,
+      "color": "#0072B2",
+      "caption": "no alignment"
+    },
+    {
+      "id": "tag-mxa5t1i2-4w-wn790q",
+      "from": 531,
+      "to": 535,
+      "color": "#F0E442",
+      "caption": "PT_LOAD"
+    },
+    {
+      "id": "tag-mxa5y5wl-4y-8hl4tk",
+      "from": 535,
+      "to": 539,
+      "color": "#D55E00",
+      "caption": "RWX"
+    },
+    {
+      "id": "tag-mxa5z181-51-zc3mkv",
+      "from": 539,
+      "to": 547,
+      "color": "#009E73",
+      "caption": "mmap offset"
+    },
+    {
+      "id": "tag-mxa5z93b-53-yfuayt",
+      "from": 547,
+      "to": 555,
+      "color": "#56B4E9",
+      "caption": "mmap addr"
+    },
+    {
+      "id": "tag-mxa5zfz0-55-w48593",
+      "from": 555,
+      "to": 563,
+      "color": "#E69F00",
+      "caption": "mmap physical addr"
+    },
+    {
+      "id": "tag-mxa60cw6-5a-jefax9",
+      "from": 563,
+      "to": 571,
+      "color": "#CC79A7",
+      "caption": "mmap file size"
+    },
+    {
+      "id": "tag-mxa60m2w-5c-wzqmar",
+      "from": 571,
+      "to": 579,
+      "color": "#009E73",
+      "caption": "mmap mem size"
+    },
+    {
+      "id": "tag-mxa60wfw-5e-397rva",
+      "from": 579,
+      "to": 587,
+      "color": "#F0E442",
+      "caption": "no alignment"
     }
   ]
 }
